@@ -1,0 +1,114 @@
+[
+  {
+    "type": "category",
+    "image": "https://i.ibb.co/k6cgFLwt/paraguay.png",
+    "title": "0984287662",
+    "items": [
+      {
+        "name": "contacto",
+        "url": "https://rds3gen.desdeparaguay.net/satelitaltv/satelitaltv/chunklist.m3u8?admin=nacion",
+        "icono": "https://i.ibb.co/2TSxtJ7/canal-8-villa.png"
+      },
+      {
+        "name": "0984287662",
+        "url": "https://rds3gen.desdeparaguay.net/gentv/gentv_py_alta/chunklist.m3u8?admin=nacion",
+        "icono": "https://i0.wp.com/television.com.py/wp-content/uploads/2020/10/LogoGENtvpy.jpg?fit=620%2C350&ssl=1"
+      },
+      {
+        "name": "TELEFUTURO",
+        "url": "https://copacogen.desdeparaguay.net/telefuturo/telefuturo_py_alta/index.m3u8?admin=tvaccion",
+        "icono": "https://i.ibb.co/Hp9jRYsP/telefuturo-new-logo-2022-by-randomuser2040-dfhp9ty-fullview.png"
+      },
+      {
+        "name": "C9N",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1443.m3u8",
+        "icono": "https://i.ibb.co/Z6y9wbMT/330x330-logo-grande-C9-N.png"
+      },
+      {
+        "name": "SNT",
+        "url": "https://alba-py-snt-snt.stream.mediatiquestream.com/index.m3u8",
+        "icono": "https://i.ibb.co/bjfm9sfR/image.png"
+      },
+      {
+        "name": "PARAVISIÓN",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
+        "icono": "https://directostv.teleame.com/wp-content/uploads/2020/04/Paravisi%C3%B3n-en-vivo-Online-1.png"
+      },
+      {
+        "name": "LA TELE HD",
+        "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+        "icono": "https://directostv.teleame.com/wp-content/uploads/2018/06/La-Tele-Canal-11-en-vivo-Online.png"
+      },
+      {
+        "name": "TRECE",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+        "icono": "https://i.ibb.co/BKFTqfpx/image.png"
+      },
+      {
+        "name": "ABC",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+        "icono": "https://i.ibb.co/d4s6q5mD/image.png"
+      },
+      {
+        "name": "PARAGUAY TV",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/118.m3u8",
+        "icono": "https://i.ibb.co/pB0cvBG1/py-Tv-web-2.png"
+      },
+      {
+        "name": "ÑANDUTI TV",
+        "url": "https://rds3gen.desdeparaguay.net/nandutitv/nandutitv_baja/playlist.m3u8",
+        "icono": "https://i.ibb.co/r2DnTpxP/vnIkhRO.png"
+      },
+      {
+        "name": "TV CAMARA",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8",
+        "icono": "http://imgfz.com/i/QTcoH5d.jpeg"
+      },
+      {
+        "name": "SUR TV",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1596.m3u8",
+        "icono": "https://i.ibb.co/WW26ctDc/image.png"
+      },
+      {
+        "name": "UNIVERSO TV",
+        "url": "https://rds3gen.desdeparaguay.net/universotv/universotv_int_alta/index.m3u8?admin=nacion",
+        "icono": "https://i.ibb.co/zVv33gzz/image.png"
+      },
+      {
+        "name": "E40",
+        "url": "https://rds3gen.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
+        "icono": "https://i.ibb.co/jz9XkvP/e40.png"
+      },
+      {
+        "name": "POPU TV",
+        "url": "https://rds3gen.desdeparaguay.net/universotv/universotv_py_alta/chunklist.m3u8?admin=nacion",
+        "icono": "https://i.ibb.co/d0fxfHsr/image.png"
+      },
+      {
+        "name": "NPY",
+        "url": "https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion",
+        "icono": "https://i.ibb.co/s9Qr9gmw/image.png"
+      },
+      {
+        "name": "UNICANAL",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
+        "icono": "https://i.ibb.co/0NwTTY1/image.png"
+      },
+      {
+        "name": "UNION TV",
+        "url": "https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+        "icono": "https://i.ibb.co/HLvq6nfQ/logo-retina-01.png"
+      },
+      {
+        "name": "HEI",
+        "url": "https://rds3gen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
+        "icono": "https://i.ibb.co/1fL1SsSm/image.png"
+      },
+      {
+        "name": "Mi Tv",
+        "icono": "https://i.postimg.cc/qvvgzQzD/1200px-LOGO-MITV-ALTA-DEFINICION-2020-PNG.png",
+        "url": "https://rds3.desdeparaguay.net:443/mitv/mitv/chunklist.m3u8?admin=nacion"
+      }
+    ]
+  }
+]
